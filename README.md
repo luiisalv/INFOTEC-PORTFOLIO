@@ -140,7 +140,7 @@ Se priorizan los siguientes principios:
 
 ## Sitio web
 
-**INFOTEC PIURA:** [Visitar sitio web oficial]("infotecpiura.com.pe")
+**INFOTEC PIURA:** [Visitar sitio web oficial](https://infotecpiura.com.pe)
 
 ## Estado del proyecto
 
